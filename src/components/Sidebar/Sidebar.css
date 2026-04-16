@@ -1,0 +1,66 @@
+.sidebar {
+  font-family: Montserrat, sans-serif;
+  position: sticky;
+  top: 0;
+  left: 0;
+  margin: 6px 78px 0 300px;
+  padding: 0 21px;
+  width: 287px;
+  height: 95vh; 
+  border: 1px solid #000000;
+  border-radius: 32px;
+  background-color: #D6EAD8;
+}
+
+.avatar {
+  text-align: center;
+  margin-top: 40px;
+}
+
+.greeting-h {
+    font-weight: 600;
+    line-height: 120%;
+    letter-spacing: 0;
+    font-size: 16px;
+}
+
+.li-menu {
+  text-decoration: none;
+  color: #000000;
+    
+}
+
+.active {
+  color: #F49425;
+}
+
+.ul-menu {
+  list-style-type: none;
+  font-size: 16px;
+  padding-left: 32px;
+  line-height: 3.5;
+}
+
+.avatar-img {
+  width: 120px;
+  height: 120px;
+  border: 1px solid;
+  border-radius: 50%;
+  background-color: #FFFEF0;
+}
+
+.exit-button {
+  position: absolute;
+  bottom: 130px; 
+  border: none;
+  background-color: #D6EAD8;
+  font-size: 16px;
+  font-family: Montserrat, sans-serif;
+}
+
+.logo {
+  position: absolute;
+  left: 30%;
+  bottom: 20px;
+  font-size: 36px; 
+}

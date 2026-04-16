@@ -1,0 +1,23 @@
+.header-text {
+  font-size: 36px;
+}
+
+.add-user-btn {
+    font-family: Montserrat, sans-serif;
+    font-weight: 600;
+    width: 296px;
+    height: 51px;
+    border-radius: 16px;
+    border: 1px solid #000000;
+    background-color: #FFC33E;
+    font-size: 16px;
+    box-shadow: 4px 4px #000000
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 10px;
+  width: 100%;
+}

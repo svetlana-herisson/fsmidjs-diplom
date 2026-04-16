@@ -1,0 +1,176 @@
+.user-table {
+  width: 100%;
+  border-collapse: separate; /* вместо collapse */
+  border-spacing: 0; /* убирает промежутки между ячейками */
+  text-align: left;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid #000000;
+}
+
+.user-table th,
+.user-table td {
+  padding: 16px 10px;
+  border-bottom: 1px solid #e0e0e0;
+  
+}
+
+.user-table thead tr:first-child th {
+  border-bottom: 2px solid #D6EAD8;
+}
+
+.user-table tbody tr:nth-child(even) {
+  background-color: #FFFEF0;
+}
+
+.user-table tbody tr:nth-child(odd) {
+  background-color: #F0FFF1;
+}
+
+.user-table tbody tr:hover {
+  background-color: #6AA378;
+  color: #000000;
+}
+
+.user-table tbody tr:hover .email-text {
+  color: #000000;
+}
+
+.user-table tbody tr:hover .th-table-id {
+  color: #000000;
+}
+
+.td-table-users-info {
+    align-items: center;
+}
+
+.th-table {
+  padding: 24px 10px;
+  background-color: #D6EAD8;
+  color: #93A497;
+  font-weight: 600;
+}
+
+.th-table-id{
+    font-family: Montserrat, sans-serif;
+    color: #93A497;
+    font-size: 16px;
+    text-align: center;
+}
+
+.th-table-fio {
+    font-size: 14px;
+    font-weight:400;
+}
+
+.email-text {
+  color: #93A497; 
+  font-size: 14px;
+  font-weight: 400;
+}
+
+
+.chat-button-container {
+  position: relative;
+  display: inline-block;
+}
+
+.chat-button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 8px;
+  border-radius: 50%;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.user-filter {
+  padding: 16px 0 10px 0;
+
+}
+
+.filter-buttons {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.filter-btn {
+  position: relative;
+  font-family: Montserrat, sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  padding: 8px 15px 10px 0;
+  border: none;
+  background: white;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+
+.filter-btn.active {
+  color: #F49425;
+}
+
+.filter-btn.active::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background-color: #F49425;
+}
+/* кнопок пролистывания страниц */
+.pagination-controls {
+  background-color: #FFFEF0;
+  margin-left: auto;
+  margin-right: auto;
+  border: 1px solid #000000;
+  border-radius: 32px;
+  height: 68px;
+  max-width: 400px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.pagination-btn {
+  width: 36px;
+  height: 36px;
+  background-color: #6AA378;
+  color: #000000;
+  border: 1px solid #000000;
+  border-radius: 18px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.page-numbers {
+  display: flex;
+  gap: 5px;
+}
+
+.page-number {
+  background-color: #FFFEF0;
+  padding: 8px 13px;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.active-page {
+  background-color: #ffcc00;
+  color: black;
+  pointer-events: none;
+  border-radius: 18px;
+  border: 1px solid #000;
+}
+
